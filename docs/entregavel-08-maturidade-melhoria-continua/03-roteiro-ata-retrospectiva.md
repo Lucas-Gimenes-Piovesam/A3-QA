@@ -1,49 +1,100 @@
-# 3. Ata de retrospectiva — MODELO A PREENCHER PELO GRUPO
+# Entregável 8 — Ata de Retrospectiva do Projeto A3-QA
 
-> **Não preencher com informações presumidas.** Este arquivo não representa uma reunião realizada. Substituir campos somente depois da conversa real.
+**Projeto:** Expense Tracker — Gestão e Qualidade de Software  
+**Data:** 30/11/2026  
+**Horário da reunião:** [INSERIR HORÁRIO REAL]  
+**Modalidade sugerida:** Reunião on-line  
+**Participantes:** Lucas Gimenes Piovesam e Eduardo Juvenasso  
+**Período analisado:** Novembro de 2026  
+**Status:** Minuta para validação pelos participantes.
 
-**Data e horário real:** [preencher]  
-**Local / meio de reunião:** [preencher]  
-**Facilitador:** [preencher]  
-**Participantes presentes:** [preencher nomes reais]  
-**Intervalo de trabalho analisado:** [preencher]  
-**Pauta:** maturidade do processo, riscos de qualidade e ações para o A3.
+## 1. Objetivo
 
-## 1. Conferência das evidências
+Avaliar as práticas utilizadas no desenvolvimento do Expense Tracker, identificar os resultados alcançados, analisar dificuldades e propor melhorias no processo de garantia da qualidade de software.
 
-- PRs #1, #2, #3 e aprovações: [aceito / questionado + comentário]
-- CI: cinco falhas iniciais e seis sucessos recentes: [aceito / questionado + comentário]
-- TDD: commit GREEN vazio: [aceito / questionado + comentário]
-- Horas reais e atas: [aceito / questionado + comentário]
-- Métricas desatualizadas após merges: [aceito / questionado + comentário]
+## 2. Resultados observados
 
-## 2. Start / Stop / Continue — opiniões realmente discutidas
+O projeto apresenta as seguintes evidências:
 
-| Categoria | Proposta discutida | Autor / validação | Resultado |
-|---|---|---|---|
-| Start | [preencher] | [preencher] | [preencher] |
-| Stop | [preencher] | [preencher] | [preencher] |
-| Continue | [preencher] | [preencher] | [preencher] |
+- Os dez entregáveis foram documentados no GitHub.
+- Os Pull Requests #1 a #6 foram integrados à branch `main`.
+- O pipeline de integração contínua executou testes automatizados, verificações de cobertura e análise estática.
+- Foram corrigidas falhas relacionadas à aceitação de valores financeiros inválidos, como `NaN`, `Infinity` e orçamentos negativos.
+- O experimento de inovação apresentou seis casos conformes na versão inicial e dez na versão corrigida, utilizando o mesmo conjunto de dez testes.
 
-## 3. Ações acordadas (mínimo 3)
+Também foram identificadas limitações no registro de horas, na rastreabilidade do ciclo TDD e na comparação controlada entre testes manuais e apoiados por IA.
 
-| Ação | Responsável real | Prazo aprovado | Evidência esperada | Status |
-|---|---|---|---|---|
-| [preencher] | [preencher] | [preencher] | [preencher] | A iniciar |
-| [preencher] | [preencher] | [preencher] | [preencher] | A iniciar |
-| [preencher] | [preencher] | [preencher] | [preencher] | A iniciar |
+## 3. Retrospectiva — START, STOP e CONTINUE
 
-## 4. Aprovação dos OKRs e avaliação CMMI
+### START — Começar
 
-- Matriz de nove dimensões: [aprovada / revisada / rejeitada e motivo].
-- Objetivos O1, O2 e O3: [aprovados / revisados / rejeitados e motivo].
-- Responsável por acompanhar os KRs: [preencher].
-- Data do próximo checkpoint: [preencher].
+**Proposta:** Registrar o esforço real das atividades, documentar as decisões das reuniões e manter evidências completas das execuções de testes.
 
-## 5. Confirmação
+**Justificativa:** Melhorar a precisão das estimativas e a rastreabilidade das atividades.
 
-**Secretário da ata:** [nome]  
-**Como o grupo validou:** [mensagem, comentário no PR, assinatura ou outro meio verificável]  
-**Link do commit/PR:** [preencher após publicar]
+### STOP — Parar
 
-**Status:** aguardando reunião e validação real.
+**Proposta:** Evitar commits sem alterações efetivas e a conclusão de atividades sem evidências suficientes.
+
+**Justificativa:** Reduzir inconsistências entre o histórico de desenvolvimento e a documentação, especialmente nas etapas de TDD.
+
+### CONTINUE — Continuar
+
+**Proposta:** Manter o uso de branches, Pull Requests, revisão por pares e integração contínua.
+
+**Justificativa:** Essas práticas contribuíram para identificar problemas e validar alterações antes da integração ao código principal.
+
+## 4. Plano de ações de melhoria
+
+| Ação proposta | Responsável sugerido | Prazo |
+|---|---|---|
+| Revisar os resultados do experimento de testes manuais versus IA | Lucas | 30/11/2026 |
+| Conferir as evidências do ciclo TDD e registrar suas limitações | Eduardo | 30/11/2026 |
+| Revisar métricas, gráficos e relatório acadêmico | Lucas | 30/11/2026 |
+| Conferir a demonstração do código e os materiais da apresentação | Lucas e Eduardo | 30/11/2026 |
+
+**Situação das ações:** A confirmar pelos participantes. As atividades que não forem concluídas até a entrega deverão ser identificadas como pendentes.
+
+## 5. Avaliação da maturidade — CMMI
+
+O mini-diagnóstico acadêmico documentado no Entregável 8 avaliou nove dimensões do processo, obtendo **11 de 18 pontos**, equivalentes a 61,1% da rubrica interna adotada.
+
+Os pontos fortes observados foram gestão de configuração, integração contínua e revisão por pares.
+
+As principais oportunidades de melhoria envolveram planejamento, documentação de reuniões, rastreabilidade dos requisitos e evidências do TDD.
+
+Essa avaliação é interna e não representa certificação ou classificação oficial de maturidade CMMI.
+
+## 6. Revisão dos OKRs
+
+**Objetivo 1:** Melhorar a rastreabilidade das alterações e dos testes críticos.
+
+**Objetivo 2:** Aprimorar o planejamento e a documentação das atividades.
+
+**Objetivo 3:** Preservar a estabilidade do pipeline de integração contínua.
+
+Os resultados-chave, as metas e os indicadores estão detalhados no documento `04-roadmap-e-okrs-qualidade.md`.
+
+**Prazo de revisão dos resultados:** 30/11/2026.
+
+## 7. Conclusão
+
+O projeto demonstrou avanços na qualidade do Expense Tracker por meio da implementação de validações financeiras, testes automatizados, integração contínua e controle de versões.
+
+A avaliação também identificou limitações no processo de desenvolvimento e na documentação das atividades, permitindo definir propostas de melhoria.
+
+O principal aprendizado é que a qualidade de software depende não apenas de corrigir defeitos, mas também de estabelecer processos verificáveis, medir resultados e registrar decisões.
+
+## 8. Validação pelos participantes
+
+**Data prevista de validação:** 30/11/2026
+
+**Lucas Gimenes Piovesam:** [CONFIRMAR APROVAÇÃO]
+
+**Eduardo Juvenasso:** [CONFIRMAR APROVAÇÃO]
+
+**Decisões alteradas durante a reunião:** [REGISTRAR, SE HOUVER]
+
+**Forma de validação:** Aprovação da ata ou comentário no Pull Request.
+
+**Status final:** Aguardando confirmação da reunião e aprovação pelos participantes.
